@@ -146,7 +146,7 @@ Mewtwo is our GPU-heavy machine shared with Maxim Likhachev's lab. It is primari
 
 ### Usage Rules
 
-Check Mewtwo's live status before using it: https://tinyurl.com/mewtwoserver
+Monitor Usage: https://tinyurl.com/mewtwoserver
 
 Mewtwo is shared, so please be considerate of other users. Announcements go in the `#lab-servers` Slack channel.
 
