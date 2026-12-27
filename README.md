@@ -146,6 +146,8 @@ Mewtwo is our GPU-heavy machine shared with Maxim Likhachev's lab. It is primari
 
 ### Usage Rules
 
+Before using MewTwo, check the status monitor: https://tinyurl.com/mewtwoserver
+
 Mewtwo is shared, so please be considerate of other users. Announcements go in the `#lab-servers` Slack channel.
 
 1. **Check usage before launching a job.** Always try to leave ample VRAM for others. Use `nvidia-smi` or `nvtop` to check GPU memory (VRAM), CPU, and RAM usage. If someone else's job is running, make sure yours fits in the memory that's left, and there is enough memory left.
